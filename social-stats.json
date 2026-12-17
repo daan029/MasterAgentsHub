@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T05:27:03.932Z",
+  "generatedAt": "2026-12-17T12:44:14.543Z",
   "tiktok": {
     "status": "error",
-    "lastAttemptAt": "2026-12-17T05:27:03.931Z",
+    "lastAttemptAt": "2026-12-17T12:44:14.541Z",
     "error": "missing TikTok env vars"
   },
   "instagram": {
     "status": "error",
-    "lastAttemptAt": "2026-12-17T05:27:03.931Z",
+    "lastAttemptAt": "2026-12-17T12:44:14.541Z",
     "error": "missing Meta env vars"
   }
 }
